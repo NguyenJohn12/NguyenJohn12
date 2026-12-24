@@ -1,24 +1,48 @@
-# 💫 About Me:
-I'm a second-year student at California State University, Easy Bay<br>I'm passionate with technology and software<br>I'm looking for who are exciting with tech 
+<div align="center">
 
+# Hi, I’m John Nguyen 👋
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.com/channels/@me) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/profile.php?id=100027539123742) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/nghiajohnson/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/nguyen-john-187a92263/) 
+**Final-year Computer Science student at CSU East Bay**
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Airbnb](https://img.shields.io/badge/Airbnb-%23ff5a5f.svg?style=for-the-badge&logo=Airbnb&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=NguyenJohn12&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=NguyenJohn12&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=NguyenJohn12&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I build full-stack web apps, and I’m looking for a software engineering internship.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=NguyenJohn12&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d7178?style=for-the-badge)](https://www.linkedin.com/in/nguyen-john-187a92263/)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+</div>
 
----
-[![](https://visitcount.itsvg.in/api?id=NguyenJohn12&icon=0&color=0)](https://visitcount.itsvg.in)
+## Projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [**Banking System**](https://github.com/NguyenJohn12/BankingSystem) | Banking web app with accounts and transaction history | Node.js, Express, PostgreSQL |
+| [**Multiplayer Blackjack**](https://github.com/CSUEB-Black-Jack-Group-5/CS401-BlackJack-Implementation) | Client-server card game, built by a team of five | Java, Swing, TCP/IP |
+| [**Medication Guide**](https://github.com/NguyenJohn12/HackHayward-team) | Prize-winning HackHayward demo | Python, FastAPI |
+| [**J&N Figure Store**](https://github.com/NguyenJohn12/24004-p1-Ecommerce-NgocNghia) | Online store front end | HTML, CSS, JavaScript |
+| [**Team Collaboration**](https://github.com/NguyenJohn12/RealTimeTeamCollaboration) | Real-time teamwork tool, in progress | In progress |
+
+## Skills
+
+**Languages**
+
+![Java](https://img.shields.io/badge/Java-0d7178?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d7178?style=flat-square)
+![Python](https://img.shields.io/badge/Python-0d7178?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-0d7178?style=flat-square)
+![HTML](https://img.shields.io/badge/HTML-0d7178?style=flat-square)
+![CSS](https://img.shields.io/badge/CSS-0d7178?style=flat-square)
+
+**Frameworks**
+
+![React](https://img.shields.io/badge/React-b8462f?style=flat-square)
+![Next.js](https://img.shields.io/badge/Next.js-b8462f?style=flat-square)
+![Express](https://img.shields.io/badge/Express-b8462f?style=flat-square)
+![Flask](https://img.shields.io/badge/Flask-b8462f?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-b8462f?style=flat-square)
+
+**Databases and tools**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-5b4bb7?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-5b4bb7?style=flat-square)
+![Git](https://img.shields.io/badge/Git-5b4bb7?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-5b4bb7?style=flat-square)
+![Vite](https://img.shields.io/badge/Vite-5b4bb7?style=flat-square)
